@@ -18,19 +18,46 @@ You also need to register for an account on stripe.com to ...
 
 Go there ... do that ... obtain the API key
 
-Stripe API supports the following types of authenticate:
+Stripe API supports the following types of authentication:
 - bearer token
 
-Authorization Example:
+Authentication Example:
 
 ## Requests and responses of the Stripe API
 
 Requests you can use:
 
+
 Responses you can expect:
+
 
 ## Functionality of the Stripe API
 
 As a developer using the Stripe API, you can
 - Check the Balance ...
-- 
+
+### Balance
+
+You can use the balance request to ...
+
+#### Operation and Endpoint details
+
+Use the `GET` operation for balance requests.
+
+Use the `{{baseUrl}}/v1/balance` endpoint for balance requests.
+
+#### Responses
+
+Response code: `401 Unauthorized`
+
+`{`
+    `"error": {`
+        `"message": "Invalid API Key provided: <BearerT************************************************************************************************************AwS2",`
+        `"type": "invalid_request_error"`
+    `}`
+`}`
+
+#### Parameters
+
+Information on parameters
+
