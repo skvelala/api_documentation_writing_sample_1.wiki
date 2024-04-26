@@ -1,18 +1,17 @@
-This is the technical writing portfolio of Krishna V.
-
 # Sample Stripe API Documentation
 
 ## Introduction
 
-What is Stripe
+### What is Stripe
 Stripe is...
 
-What can Stripe API be used for
+### What can Stripe API be used for
 Use this API for ....
 
 ## How to connect to the Stripe API
 
 To connect to Stripe API, you need to use the ... base URL.
+
 You also need to register for an account on stripe.com to ...
 
 ## How to authenticate to the Stripe API
